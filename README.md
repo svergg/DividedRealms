@@ -1,3 +1,16 @@
+# Divided Realms + Autopilot (svergg's fork)
+
+This is [Divided Realms](https://github.com/rambodolphin13/DividedRealms) by rambodolphin13 with one thing added: the
+**[Autopilot](autopilot/README.md)**, server scripts that hunt, raid, run the Master Level trials and sell the loot for your
+character while you watch.
+
+**[Install it](autopilot/README.md#install)** · **[All commands](autopilot/COMMANDS.md)**
+
+The only changes from the original are the `autopilot` folder and this note (December 25, 2026). Get the game itself from the
+[original project](https://github.com/rambodolphin13/DividedRealms/releases). Report autopilot problems here, everything else there.
+
+---
+
 # Divided Realms
 
 ### A living, single-player Camelot for the retail 1.130 client
