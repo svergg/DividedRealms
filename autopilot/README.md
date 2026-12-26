@@ -33,6 +33,9 @@ by deleting two folders.
 |---|---|
 | Level up while I watch | `/autopilot on` |
 | Fight whatever I select, with my best spells | `/autopilot fight on` |
+| Level a new character the ordinary way: quests, a group of helpers of his level, his own gear and training, long trips on dry land | `/autopilot quester on` / `off` |
+| Run behind a Skald instead of riding: he leads, you press FOLLOW once | `/autopilot skald` (`off` = by horse) |
+| Midgard: call only trolls as helpers | `/autopilot trolls on` / `off` |
 | Raid bosses and trials by itself (level 50) | `/autopilot raider on` |
 | Stop everything | `/autopilot off` |
 
